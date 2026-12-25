@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<meta name="theme-color" content="#0f3326">
+<title>The Royal Butt Polishing Ceremony 2027</title>
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bg" aria-hidden="true"></div>
+<div id="lights" aria-hidden="true"></div>
+
+<header id="topbar">
+  <span class="brand">♛ Royal Butt Grooming Club</span>
+  <div class="audio">
+    <button id="musicBtn" type="button" aria-pressed="true">♫ Music: On</button>
+    <button id="sfxBtn" type="button" aria-pressed="true">Sound FX: On</button>
+    <label>Vol <input id="volume" type="range" min="0" max="100" value="60" aria-label="Volume"></label>
+  </div>
+</header>
+
+<main id="start" class="screen">
+  <div class="panel intro">
+    <div class="crest">♛</div>
+    <h1>The Royal Butt Polishing Ceremony 2027</h1>
+    <p class="sub">A Royal Treatment for a Very Special Bottom.</p>
+    <hr>
+    <h2>GOOD EVENING, SIR!</h2>
+    <p>Welcome to the Royal Butt Grooming Club.</p>
+    <p>Your mission is simple: transform an ordinary bottom into a magnificent masterpiece worthy of welcoming 2027.</p>
+    <p>Five treatments. One glorious bottom.</p>
+    <p><em>Are you ready, Sir?</em></p>
+    <button id="startBtn" class="royal" type="button">LET’S GET STARTED</button>
+  </div>
+</main>
+
+<main id="game" class="screen" hidden>
+  <section id="info" class="panel">
+    <p class="eyebrow" id="stepNo"></p>
+    <h2 id="stepName"></h2>
+    <p id="stepHelp"></p>
+  </section>
+  <section id="stage">
+    <canvas id="play" aria-label="Treatment area. Drag to groom."></canvas>
+    <div id="toast" hidden><strong></strong><span></span></div>
+  </section>
+  <aside id="side" class="panel">
+    <div id="meter">
+      <h3 id="meterTitle"></h3>
+      <div class="track"><div id="fill"></div></div>
+      <p><output id="pct">0%</output> <span id="meterLabel"></span></p>
+      <ul id="scale"><li>100% — ABSOLUTELY FABULOUS!</li><li>75% — ALMOST FABULOUS</li><li>50% — LOOKING GOOD</li><li>25% — GETTING THERE</li><li>0% — DULL</li></ul>
+    </div>
+    <ol id="steps"></ol>
+  </aside>
+</main>
+
+<div id="celebrate" hidden>
+  <div class="cert">
+    <svg class="crown" viewBox="0 0 120 80" aria-hidden="true"><path d="M10 68L4 14l30 22L60 4l26 32 30-22-6 54z" fill="#e8c46d" stroke="#8a6a28" stroke-width="3"/><rect x="10" y="68" width="100" height="10" fill="#e8c46d" stroke="#8a6a28" stroke-width="3"/><circle cx="60" cy="50" r="7" fill="#7b2435"/><circle cx="32" cy="55" r="5" fill="#0f3326"/><circle cx="88" cy="55" r="5" fill="#0f3326"/></svg>
+    <h2>CERTIFIED SUPERSTAR BOTTOM</h2>
+    <p>ROYALLY POLISHED FOR 2027.</p>
+  </div>
+</div>
+
+<div id="notice" role="alert" hidden><p>WAIT！SPECIAL MESSAGE FROM WORM IS COMING</p></div>
+
+<main id="card" class="screen" hidden>
+  <article class="greeting">
+    <div class="holly" aria-hidden="true">❄ ✦ ★ ✦ ❄</div>
+    <h2 class="reveal">🌟 A SUPERSTAR’S NEW YEAR WISH 🌟</h2>
+    <p class="reveal">May you and your perfectly polished bum shine bright like the superstar you are throughout 2027!</p>
+    <p class="reveal">Thank you for finding me on this island, for taking care of me, and for always being supportive.</p>
+    <p class="reveal">This has been the best relationship I’ve had in my life so far. It hasn’t been perfect, but it’s been perfectly special in its own way.</p>
+    <p class="reveal">Wishing you good health, endless happiness, and plenty of reasons to smile throughout 2027.</p>
+    <p class="reveal">Keep shining, superstar! ✨</p>
+    <div class="reveal bigstar" aria-hidden="true">★</div>
+    <blockquote id="butler" class="reveal" aria-label="“Well done, Sir! You are now officially ready to shine your way into 2027!”"></blockquote>
+    <div class="reveal actions">
+      <button id="againBtn" class="royal" type="button">POLISH AGAIN</button>
+    </div>
+  </article>
+</main>
+
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="flash" aria-hidden="true"></div>
+<noscript><p style="color:#fff;padding:2em">Please enable JavaScript to play.</p></noscript>
+<script src="script.js"></script>
+</body>
+</html>
